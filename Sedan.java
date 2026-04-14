@@ -30,6 +30,6 @@ public class Sedan extends Vehicle implements Automobile {
 
     @Override
     public void honk() {
-        System.out.println("Sedan (" + color + " " + brand + ") honks: Beep beep!");
+        System.out.println("Sedan (" + color + " " + brand + ") honks: beep beep!");
     }
 }

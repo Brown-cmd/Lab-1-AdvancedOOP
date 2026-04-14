@@ -1,13 +1,12 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("--- Advanced OOP Lab 1 ---");
         
         Sedan mySedan = new Sedan("Toyota Fielder", "Maroon");
         
-        System.out.println("\n--- Demonstrating Method Overriding ---");
+        System.out.println("\nMethod Overriding:");
         mySedan.accelerate(); 
         
-        System.out.println("\n--- Demonstrating Method Overloading ---");
+        System.out.println("\nMethod Overloading:");
         mySedan.accelerate(120); 
         
         mySedan.stop();

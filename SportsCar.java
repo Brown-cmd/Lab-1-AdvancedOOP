@@ -6,22 +6,22 @@ public class SportsCar extends Vehicle implements Automobile {
 
     @Override
     public void accelerate() {
-        System.out.println("SportsCar (" + color + " " + brand + ") is accelerating rapidly with a roar.");
+        System.out.println("SportsCar (" + color + " " + brand + ") is accelerating rapidly.");
     }
 
     @Override
     public void stop() {
-        System.out.println("SportsCar (" + color + " " + brand + ") uses high-performance brakes to stop.");
+        System.out.println("Sportscar (" + color + " " + brand + ") uses high-performance brakes to stop.");
     }
 
     @Override
     public void gas() {
-        System.out.println("Filling SportsCar (" + color + " " + brand + ") with premium gasoline.");
+        System.out.println("Filling SportsCar (" + color + " " + brand + ") with premium fuel.");
     }
 
     @Override
     public void turn(String direction) {
-        System.out.println("SportsCar (" + color + " " + brand + ") sharply turns " + direction + ".");
+        System.out.println("SportsCar (" + color + " " + brand + ") turns " + direction + ".");
     }
 
     @Override
